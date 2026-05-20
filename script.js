@@ -1,4 +1,4 @@
-alert("1");
+
 const addTaskBtn = document.querySelector("#addTaskBtn");
 const taskInput = document.querySelector("#taskInput");
 const taskList = document.querySelector("#taskList");
